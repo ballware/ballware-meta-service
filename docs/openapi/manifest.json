@@ -2,15 +2,15 @@
   "source": "Swashbuckle.AspNetCore.Cli swagger tofile",
   "toolVersion": "10.1.3",
   "environment": "Swagger",
-  "serviceVersion": "v0.5.2-123-g41224d6-dirty",
-  "fetchedAt": "2026-11-21T09:17:59Z",
+  "serviceVersion": "v0.5.2-129-gbc27a08",
+  "fetchedAt": "2026-12-22T07:52:40Z",
   "documents": {
     "meta": {
       "file": "meta.json",
       "openapi": "3.0.4",
       "title": "ballware Meta API",
       "pathCount": 150,
-      "schemaCount": 25
+      "schemaCount": 24
     },
     "service": {
       "file": "service.json",

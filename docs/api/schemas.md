@@ -1,7 +1,7 @@
 # Component schemas
 
 Field tables for every component schema of the committed snapshots
-[meta.json](../openapi/meta.json) (25 schemas) and [service.json](../openapi/service.json) (24 schemas).
+[meta.json](../openapi/meta.json) (24 schemas) and [service.json](../openapi/service.json) (24 schemas).
 “Nullable” follows the snapshot (`nullable: true` or not). “required” lists fields the OpenAPI body
 schema marks as required; response payloads always carry them. UUID fields are GUID strings.
 
@@ -156,15 +156,6 @@ Source: `docs/openapi/meta.json#/components/schemas/Job` — src/Ballware.Meta.D
 Source: `docs/openapi/meta.json#/components/schemas/JobStates` — src/Ballware.Meta.Data/Common/JobStates.cs:6-13
 
 Enum (string): `Unknown` | `Queued` | `InProgress` | `Finished` | `Error`
-
-### ``KeyValuePair`2``
-
-Source: ``docs/openapi/meta.json#/components/schemas/KeyValuePair`2`` — shared binding type (System.Collections.Generic.KeyValuePair<string, StringValues>) used by `exporturl` form bodies
-
-| Field | Type | Nullable | Notes |
-| --- | --- | --- | --- |
-| `Key` | string | yes | form field name |
-| `Value` | array of string | no | form field value(s) |
 
 ### Lookup
 

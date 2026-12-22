@@ -544,9 +544,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -1174,9 +1177,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -1638,9 +1644,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -2102,9 +2111,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -2593,9 +2605,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -3122,9 +3137,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -3685,9 +3703,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -4248,9 +4269,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -4712,9 +4736,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -5472,9 +5499,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -6066,9 +6096,12 @@
           "content": {
             "application/x-www-form-urlencoded": {
               "schema": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/KeyValuePair`2"
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 }
               }
             }
@@ -6509,22 +6542,6 @@
           "Error"
         ],
         "type": "string"
-      },
-      "KeyValuePair`2": {
-        "type": "object",
-        "properties": {
-          "Key": {
-            "type": "string",
-            "nullable": true
-          },
-          "Value": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          }
-        },
-        "additionalProperties": false
       },
       "Lookup": {
         "type": "object",

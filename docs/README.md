@@ -27,7 +27,7 @@ derived from.
 
 ## Quick facts
 
-- Two OpenAPI documents per service: `meta` ("ballware Meta API", 150 paths, 25 schemas) and
+- Two OpenAPI documents per service: `meta` ("ballware Meta API", 150 paths, 24 schemas) and
   `service` ("ballware Service API", 17 paths, 24 schemas), OpenAPI `3.0.4`
   (`src/Ballware.Meta.Service/Startup.cs:355-365`).
 - Swagger UI: `https://localhost:6001/swagger`; raw documents at `/swagger/meta/swagger.json` and
